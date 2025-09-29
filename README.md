@@ -1,0 +1,2 @@
+# BeritNet
+Sosyal Medya Sitesi
